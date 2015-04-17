@@ -2,6 +2,8 @@
 
 I think Luke's idea is a good one, that we should try and break the first talk up to split between the three of us. 10 minutes each?
 
+### Topics for discussion
+
 #### How swift is different to common languages?
 
 1. Optionals
